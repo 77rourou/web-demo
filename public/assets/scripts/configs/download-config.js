@@ -1,9 +1,9 @@
 // 下载链接配置  全是小写
-// 最后更新时间: 11/30/2026, 11:18:37 AM
+// 最后更新时间: 12/1/2026, 6:50:52 PM
 
 const downloadLinks = {
     "v2box": {
-        "version": "v10.2.0",
+        "version": "v10.2.1",
         "android": "https://play.google.com/store/apps/details?id=dev.hexasoftware.v2box",
         "ios": "https://apps.apple.com/us/app/v2box-v2ray-client/id6446814690",
         "iosPrice": "Free"
@@ -73,11 +73,11 @@ const downloadLinks = {
         "github": "https://github.com/2dust/v2rayNG"
     },
     "singbox": {
-        "version": "v1.14.6",
-        "windows": "https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-windows-amd64-legacy-windows-7.zip",
-        "mac": "https://github.com/SagerNet/sing-box/releases/download/v1.14.6/SFM-1.14.6-Universal.pkg",
-        "linux": "https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_linux_amd64.deb",
-        "android": "https://github.com/SagerNet/sing-box/releases/download/v1.14.6/SFA-1.14.6-legacy-android-5-universal.apk",
+        "version": "v1.14.7",
+        "windows": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-windows-amd64-legacy-windows-7.zip",
+        "mac": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFM-1.14.7-Universal.pkg",
+        "linux": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_amd64.deb",
+        "android": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFA-1.14.7-legacy-android-5-universal.apk",
         "github": "https://github.com/SagerNet/sing-box",
         "ios": "https://apps.apple.com/us/app/sing-box-vt/id6673731168"
     },
