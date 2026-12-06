@@ -1,5 +1,5 @@
 // 下载链接配置  全是小写
-// 最后更新时间: 12/5/2026, 10:21:28 AM
+// 最后更新时间: 12/6/2026, 10:01:51 AM
 
 const downloadLinks = {
     "v2box": {
@@ -73,11 +73,11 @@ const downloadLinks = {
         "github": "https://github.com/2dust/v2rayNG"
     },
     "singbox": {
-        "version": "v1.14.7",
-        "windows": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-windows-amd64-legacy-windows-7.zip",
-        "mac": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFM-1.14.7-Universal.pkg",
-        "linux": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_amd64.deb",
-        "android": "https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFA-1.14.7-legacy-android-5-universal.apk",
+        "version": "v1.14.8",
+        "windows": "https://github.com/SagerNet/sing-box/releases/download/v1.14.8/sing-box-1.14.8-windows-amd64-legacy-windows-7.zip",
+        "mac": "https://github.com/SagerNet/sing-box/releases/download/v1.14.8/SFM-1.14.8-Universal.pkg",
+        "linux": "https://github.com/SagerNet/sing-box/releases/download/v1.14.8/sing-box_1.14.8_linux_amd64.deb",
+        "android": "https://github.com/SagerNet/sing-box/releases/download/v1.14.8/SFA-1.14.8-legacy-android-5-universal.apk",
         "github": "https://github.com/SagerNet/sing-box",
         "ios": "https://apps.apple.com/us/app/sing-box-vt/id6673731168"
     },
