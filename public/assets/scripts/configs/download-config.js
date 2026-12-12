@@ -1,5 +1,5 @@
 // 下载链接配置  全是小写
-// 最后更新时间: 12/11/2026, 5:52:13 PM
+// 最后更新时间: 12/12/2026, 4:39:39 PM
 
 const downloadLinks = {
     "v2box": {
@@ -58,8 +58,8 @@ const downloadLinks = {
         "github": "https://github.com/mihomo-party-org/mihomo-party"
     },
     "clashmeta": {
-        "version": "v2.11.37",
-        "android": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.37/cmfa-2.11.37-meta-universal-release.apk",
+        "version": "v2.11.38",
+        "android": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.38/cmfa-2.11.38-meta-universal-release.apk",
         "github": "https://github.com/MetaCubeX/ClashMetaForAndroid"
     },
     "surfboard": {
@@ -102,11 +102,11 @@ const downloadLinks = {
         "github": "https://github.com/yanue/V2rayU"
     },
     "karing": {
-        "version": "v1.2.26",
-        "windows": "https://github.com/KaringX/karing/releases/download/v1.2.26.2934/karing_1.2.26.2934_windows_x64.exe",
-        "mac": "https://github.com/KaringX/karing/releases/download/v1.2.26.2934/karing_1.2.26.2934_macos_universal.dmg",
-        "linux": "https://github.com/KaringX/karing/releases/download/v1.2.26.2934/karing_1.2.26.2934_linux_amd64.deb",
-        "android": "https://github.com/KaringX/karing/releases/download/v1.2.26.2934/karing_1.2.26.2934_android_arm64-v8a.apk",
+        "version": "v1.2.27",
+        "windows": "https://github.com/KaringX/karing/releases/download/v1.2.27.3013/karing_1.2.27.3013_windows_x64.exe",
+        "mac": "https://github.com/KaringX/karing/releases/download/v1.2.27.3013/karing_1.2.27.3013_macos_universal.dmg",
+        "linux": "https://github.com/KaringX/karing/releases/download/v1.2.27.3013/karing_1.2.27.3013_linux_amd64.deb",
+        "android": "https://github.com/KaringX/karing/releases/download/v1.2.27.3013/karing_1.2.27.3013_android_arm64-v8a.apk",
         "github": "https://github.com/KaringX/karing",
         "ios": "https://apps.apple.com/us/app/karing/id6472431552",
         "iosPrice": "Free"
