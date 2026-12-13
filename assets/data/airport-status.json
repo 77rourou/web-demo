@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-12T16:40:19.772Z",
-  "durationMs": 37938,
+  "updatedAt": "2026-12-13T15:43:10.853Z",
+  "durationMs": 39795,
   "summary": {
     "total": 18,
-    "online": 13,
+    "online": 12,
     "degraded": 0,
-    "offline": 3,
+    "offline": 4,
     "unknown": 2
   },
   "airports": [
@@ -16,8 +16,8 @@
       "url": "https://naiixi.com",
       "status": "online",
       "code": 403,
-      "latency": 85,
-      "checkedAt": "2026-12-12T16:39:41.834Z"
+      "latency": 114,
+      "checkedAt": "2026-12-13T15:42:31.058Z"
     },
     {
       "name": "Dlercloud",
@@ -26,8 +26,8 @@
       "url": "https://dler.pro",
       "status": "online",
       "code": 200,
-      "latency": 476,
-      "checkedAt": "2026-12-12T16:39:41.834Z"
+      "latency": 685,
+      "checkedAt": "2026-12-13T15:42:31.058Z"
     },
     {
       "name": "iNets",
@@ -36,8 +36,8 @@
       "url": "https://inets.io",
       "status": "online",
       "code": 403,
-      "latency": 46,
-      "checkedAt": "2026-12-12T16:39:41.834Z"
+      "latency": 38,
+      "checkedAt": "2026-12-13T15:42:31.058Z"
     },
     {
       "name": "顶级机场",
@@ -46,8 +46,8 @@
       "url": "https://xn--mes358a9urctx.com",
       "status": "online",
       "code": 403,
-      "latency": 37,
-      "checkedAt": "2026-12-12T16:39:41.834Z"
+      "latency": 40,
+      "checkedAt": "2026-12-13T15:42:31.058Z"
     },
     {
       "name": "FSCloud",
@@ -56,18 +56,19 @@
       "url": "https://dash.fscloud.homes",
       "status": "online",
       "code": 403,
-      "latency": 53,
-      "checkedAt": "2026-12-12T16:39:41.834Z"
+      "latency": 67,
+      "checkedAt": "2026-12-13T15:42:31.058Z"
     },
     {
       "name": "狗狗加速",
       "category": "paid",
       "tier": "admin-recommend",
       "url": "https://go.dginv.click",
-      "status": "online",
-      "code": 200,
-      "latency": 57,
-      "checkedAt": "2026-12-12T16:39:41.834Z"
+      "status": "offline",
+      "code": null,
+      "latency": 252,
+      "error": "ETIMEDOUT",
+      "checkedAt": "2026-12-13T15:42:31.058Z"
     },
     {
       "name": "快雷GO",
@@ -76,8 +77,8 @@
       "url": "https://kuailei.nnbhhxk.com",
       "status": "online",
       "code": 200,
-      "latency": 305,
-      "checkedAt": "2026-12-12T16:39:41.834Z"
+      "latency": 142,
+      "checkedAt": "2026-12-13T15:42:31.058Z"
     },
     {
       "name": "早安云",
@@ -86,8 +87,8 @@
       "url": "https://xn--9kqy92aw5h.net",
       "status": "online",
       "code": 403,
-      "latency": 29,
-      "checkedAt": "2026-12-12T16:39:41.834Z"
+      "latency": 44,
+      "checkedAt": "2026-12-13T15:42:31.058Z"
     },
     {
       "name": "Needay",
@@ -98,7 +99,7 @@
       "code": null,
       "latency": null,
       "error": "ROBOTS_DISALLOWED",
-      "checkedAt": "2026-12-12T16:39:41.834Z"
+      "checkedAt": "2026-12-13T15:42:31.058Z"
     },
     {
       "name": "魔法喵MAGICAT",
@@ -107,8 +108,8 @@
       "url": "https://magicat.click",
       "status": "online",
       "code": 403,
-      "latency": 204,
-      "checkedAt": "2026-12-12T16:39:41.834Z"
+      "latency": 173,
+      "checkedAt": "2026-12-13T15:42:31.058Z"
     },
     {
       "name": "Mitce",
@@ -117,8 +118,8 @@
       "url": "https://mitce.net",
       "status": "online",
       "code": 200,
-      "latency": 803,
-      "checkedAt": "2026-12-12T16:39:41.834Z"
+      "latency": 594,
+      "checkedAt": "2026-12-13T15:42:31.058Z"
     },
     {
       "name": "CokeCloud(可乐云)",
@@ -127,8 +128,8 @@
       "url": "https://cokecloud.net",
       "status": "online",
       "code": 200,
-      "latency": 894,
-      "checkedAt": "2026-12-12T16:39:41.834Z"
+      "latency": 738,
+      "checkedAt": "2026-12-13T15:42:31.058Z"
     },
     {
       "name": "星舰云",
@@ -139,7 +140,7 @@
       "code": null,
       "latency": null,
       "error": "ROBOTS_DISALLOWED",
-      "checkedAt": "2026-12-12T16:39:41.834Z"
+      "checkedAt": "2026-12-13T15:42:31.058Z"
     },
     {
       "name": "云安云",
@@ -148,8 +149,8 @@
       "url": "https://yay520.com",
       "status": "online",
       "code": 200,
-      "latency": 101,
-      "checkedAt": "2026-12-12T16:39:41.834Z"
+      "latency": 112,
+      "checkedAt": "2026-12-13T15:42:31.058Z"
     },
     {
       "name": "白嫖机场",
@@ -158,9 +159,9 @@
       "url": "https://xn--mesv7f5toqlp.ink",
       "status": "offline",
       "code": null,
-      "latency": 10001,
+      "latency": 10000,
       "error": "TIMEOUT",
-      "checkedAt": "2026-12-12T16:39:41.834Z"
+      "checkedAt": "2026-12-13T15:42:31.058Z"
     },
     {
       "name": "小飞云",
@@ -169,9 +170,9 @@
       "url": "https://xiaofeiyun.sylu.cc",
       "status": "offline",
       "code": null,
-      "latency": 36,
+      "latency": 1,
       "error": "ENOTFOUND",
-      "checkedAt": "2026-12-12T16:39:41.834Z"
+      "checkedAt": "2026-12-13T15:42:31.058Z"
     },
     {
       "name": "华夏联盟 Accelerate",
@@ -180,9 +181,9 @@
       "url": "https://www.huaxia.cyou",
       "status": "offline",
       "code": null,
-      "latency": 26,
+      "latency": 2,
       "error": "ENOTFOUND",
-      "checkedAt": "2026-12-12T16:39:41.834Z"
+      "checkedAt": "2026-12-13T15:42:31.058Z"
     },
     {
       "name": "乐猫机场",
@@ -191,8 +192,8 @@
       "url": "https://a1.lemao888.top",
       "status": "online",
       "code": 200,
-      "latency": 76,
-      "checkedAt": "2026-12-12T16:39:41.834Z"
+      "latency": 213,
+      "checkedAt": "2026-12-13T15:42:31.058Z"
     }
   ]
 }
