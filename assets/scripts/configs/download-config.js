@@ -1,5 +1,5 @@
 // 下载链接配置  全是小写
-// 最后更新时间: 12/23/2026, 8:28:34 AM
+// 最后更新时间: 12/24/2026, 8:27:31 AM
 
 const downloadLinks = {
     "v2box": {
@@ -73,11 +73,11 @@ const downloadLinks = {
         "github": "https://github.com/2dust/v2rayNG"
     },
     "singbox": {
-        "version": "v1.14.10",
-        "windows": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/sing-box-1.14.10-windows-amd64-legacy-windows-7.zip",
-        "mac": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/SFM-1.14.10-Universal.pkg",
-        "linux": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/sing-box_1.14.10_linux_amd64.deb",
-        "android": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/SFA-1.14.10-legacy-android-5-universal.apk",
+        "version": "v1.14.11",
+        "windows": "https://github.com/SagerNet/sing-box/releases/download/v1.14.11/sing-box-1.14.11-windows-amd64-legacy-windows-7.zip",
+        "mac": "https://github.com/SagerNet/sing-box/releases/download/v1.14.11/SFM-1.14.11-Universal.pkg",
+        "linux": "https://github.com/SagerNet/sing-box/releases/download/v1.14.11/sing-box_1.14.11_linux_amd64.deb",
+        "android": "https://github.com/SagerNet/sing-box/releases/download/v1.14.11/SFA-1.14.11-legacy-android-5-universal.apk",
         "github": "https://github.com/SagerNet/sing-box",
         "ios": "https://apps.apple.com/us/app/sing-box-vt/id6673731168"
     },
@@ -103,10 +103,10 @@ const downloadLinks = {
     },
     "karing": {
         "version": "v1.2.29",
-        "windows": "https://github.com/KaringX/karing/releases/download/v1.2.29.3210/karing_1.2.29.3210_windows_x64.exe",
-        "mac": "https://github.com/KaringX/karing/releases/download/v1.2.29.3210/karing_1.2.29.3210_macos_universal.dmg",
-        "linux": "https://github.com/KaringX/karing/releases/download/v1.2.29.3210/karing_1.2.29.3210_linux_amd64.deb",
-        "android": "https://github.com/KaringX/karing/releases/download/v1.2.29.3210/karing_1.2.29.3210_android_arm64-v8a.apk",
+        "windows": "https://github.com/KaringX/karing/releases/download/v1.2.29.3211/karing_1.2.29.3211_windows_x64.exe",
+        "mac": "https://github.com/KaringX/karing/releases/download/v1.2.29.3211/karing_1.2.29.3211_macos_universal.dmg",
+        "linux": "https://github.com/KaringX/karing/releases/download/v1.2.29.3211/karing_1.2.29.3211_linux_amd64.deb",
+        "android": "https://github.com/KaringX/karing/releases/download/v1.2.29.3211/karing_1.2.29.3211_android_arm64-v8a.apk",
         "github": "https://github.com/KaringX/karing",
         "ios": "https://apps.apple.com/us/app/karing/id6472431552",
         "iosPrice": "Free"
