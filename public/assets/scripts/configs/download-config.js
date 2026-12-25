@@ -1,5 +1,5 @@
 // 下载链接配置  全是小写
-// 最后更新时间: 12/25/2026, 8:43:33 AM
+// 最后更新时间: 12/25/2026, 8:46:32 AM
 
 const downloadLinks = {
     "v2box": {
@@ -132,7 +132,7 @@ const downloadLinks = {
         "iosPrice": "$9.99"
     },
     "surge5": {
-        "version": "v6.1.1",
+        "version": "v6.1.0",
         "ios": "https://apps.apple.com/us/app/surge-5/id1442620678",
         "iosPrice": "Free"
     },
